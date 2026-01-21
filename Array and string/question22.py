@@ -12,7 +12,7 @@
 # Output: true
 # Example 3:
 
-# Input: nums = [1,2,3,1,2,3], k = 2
+# Input     : nums = [1,2,3,1,2,3], k = 2
 # Output: false
  
 
@@ -22,11 +22,20 @@
 # -109 <= nums[i] <= 109
 # 0 <= k <= 105
 
-nums=list(map(int,input().split()))
-k=int(input())
-index_map={}
-for i in range(len(nums)):
-    if nums[i] in index_map and i - index_map[nums[i]] <= k:
-        print("true")
-        break
-    index_map[nums[i]] = i
+# from typing import List
+# def containsNearbyDuplicate(nums: List[int], k: int) -> bool:
+#     num_dict = {}
+    
+#     for i, num in enumerate(nums):
+#         if num in num_dict and i - num_dict[num] <= k:
+#             return True
+#         num_dict[num] = i
+    
+#     return False
+# # Example usage:
+# nums = [1,2,3,1]
+# k = 3
+# print(containsNearbyDuplicate(nums, k))  # Output: True
+
+
+ 
